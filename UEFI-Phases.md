@@ -25,22 +25,22 @@ For compatibility, latest processors will start from real mode and switch to pro
 Opens:
   Locates SecCore FFS means ?
 
-• Handling all platform restart events.
-• Locate Boot Firmware volume(BFV) on flash memory by its GUID.
-• Creating a temporary memory store.
-  MTRR's configured to use chache memory as RAM(CAR).
+* Handling all platform restart events.
+* Locate Boot Firmware volume(BFV) on flash memory by its GUID.
+* Creating a temporary memory store.
+  MTRR's configured to use cache memory as RAM(CAR).
   Here No eviction mode enabled to avoid gradual data export into primary memory that leads SEC phase failure.
   MTRR's also responsible for Boot Firmware volume write protected(Open: These are on Flash why to make WP??).
-• Serving as the root of trust in the system.
+* Serving as the root of trust in the system.
   In inductive security design systems, the module which is going to take control subsequently has to be authenticated by SEC firmware(which has root).
   SO here PEI foundation has to be authenticated by SEC.
   Understanding: 
     Piece of firmware which is on ROM, encrypted with OEM signature.
-• Passing handoff information to the PEI Foundation.
-  CAR size and location.
-  Stack size and location.
-  BFV size and location.
-  List of PPI descriptors to be installed by PEI initially.
+* Passing handoff information to the PEI Foundation.
+  1. CAR size and location.
+  1.   Stack size and location.
+  1.   BFV size and location.
+  1.   List of PPI descriptors to be installed by PEI initially.
     Platform Information PPI: Abstracts platform specific information required for PEI foundation to know where to begin dispatching PEIMs.
     HOB Data PPI: If this PPI present in list of PPIs from SEC to PEI phase, PEI foundation call gethob() function to get list of all HOBs and to install it. This retriving and installing HOB list will happen in between installing PPI list passed from SEC to PEI and PEIM dispatcher.
 
