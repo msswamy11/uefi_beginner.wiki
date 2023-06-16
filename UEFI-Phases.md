@@ -49,6 +49,7 @@ Execution never comes to SEC, unit next reset.
 
 # => UEFI Pre-EFI Initialization code(PEI)
 Open: What is Boot strap processor.?
+
     -> PEI Foundation
     Initialize Permanent memory fully/partially based on implementation. (Where exactly ? end of PEI ? In PEI foundation or PEIMs phase ?)
     Pass Primary memory information to DXE via HOB.
