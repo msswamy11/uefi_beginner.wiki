@@ -77,12 +77,12 @@ Open: What is Boot strap processor.?
     
 
 # => UEFI Driver execution code(DXE)
-  DXE Foundation - Produces below services
-    Boot services
-    Run time services
-  DXE Dispatcher
-    Evaluates DPEX, and start execution DXE driver.
-  DXE Driver
+  * DXE Foundation - Produces below services
+    1. Boot services
+    1.     Run time services
+  * DXE Dispatcher
+    1. Evaluates DPEX, and start execution DXE driver.
+ *  DXE Driver
   
 
 # => UEFI Boot device selection(BDS)
