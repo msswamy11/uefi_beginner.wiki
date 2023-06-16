@@ -1,6 +1,6 @@
 Below content inherited from open sources
-  https://uefi.org/specs/PI/1.8/V1_Security_SEC_Phase_Information.html
-  PI Spec 1.6 - https://uefi.org/sites/default/files/resources/PI_Spec_1_6.pdf
+  *   UEFI Org spec - https://uefi.org/specs/PI/1.8/V1_Security_SEC_Phase_Information.html
+  *   PI Spec 1.6 - https://uefi.org/sites/default/files/resources/PI_Spec_1_6.pdf
   
   
 ### Some details about Flash:
