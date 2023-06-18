@@ -21,7 +21,7 @@ As we learned 8086 operates in real mode that is 16 bit.
   
 For compatibility, latest processors will start from real mode and switch to protected mode.
 
-# => UEFI Security phase(SEC)
+# UEFI Security phase(SEC)
 Opens:
   Locates SecCore FFS means ?
 
@@ -47,7 +47,7 @@ Opens:
 Execution never comes to SEC, unit next reset.
 
 
-# => UEFI Pre-EFI Initialization code(PEI)
+# UEFI Pre-EFI Initialization code(PEI)
 Open: What is Boot strap processor.?
 1. PEI Foundation
     * Initialize Permanent memory fully/partially based on implementation. (Where exactly ? end of PEI ? In PEI foundation or PEIMs phase ?)
@@ -70,12 +70,12 @@ Open: What is Boot strap processor.?
     * It will start executing PEIMs based on PPIs installed by foundation code.
     * Last PEIM is to hand over control to DXE phase.
  
-    PEI --> DXE
+### PEI --> DXE
     The PEI Foundation uses a special PPI named the DXE Initial Program Load (IPL) PPI to discover and dispatch the DXE Foundation and components that are needed to run the DXE Foundation The final action of the PEI Foundation is to locate and pass control to the DXE IPL PPI. To accomplish this, the PEI Foundation scans all PPIs by GUID for the GUID matching the DXE IPL PPI.
 
 
 
-# => UEFI Driver execution code(DXE)
+# UEFI Driver execution code(DXE)
 1. DXE Foundation - Produces below services
     * Boot services
     * Run time services
@@ -84,4 +84,4 @@ Open: What is Boot strap processor.?
 1. DXE Driver
   
 
-# => UEFI Boot device selection(BDS)
+# UEFI Boot device selection(BDS)
