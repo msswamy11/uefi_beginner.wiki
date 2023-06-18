@@ -50,10 +50,10 @@ Execution never comes to SEC, unit next reset.
 # => UEFI Pre-EFI Initialization code(PEI)
 Open: What is Boot strap processor.?
 1. PEI Foundation
-  Initialize Permanent memory fully/partially based on implementation. (Where exactly ? end of PEI ? In PEI foundation or PEIMs phase ?)
-    Pass Primary memory information to DXE via HOB.
-    Describe Firmware volume locations in HOB.
-    Discover boot mode.
+    * Initialize Permanent memory fully/partially based on implementation. (Where exactly ? end of PEI ? In PEI foundation or PEIMs phase ?)
+*     Pass Primary memory information to DXE via HOB.
+*     Describe Firmware volume locations in HOB.
+*     Discover boot mode.
     
 1. PEI services list
       PPI Service - Facilitate intermodule calls between PEIMs.
