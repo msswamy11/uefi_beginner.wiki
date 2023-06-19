@@ -23,6 +23,6 @@ How OS controls UEFI over ACPI?<br />
 What are all ACPI tables available?<br />
 
 
-Is interrupts available in UEFI?
-How keyboard key read works in UEFI?
+Is interrupts available in UEFI?<br />
+How keyboard key read works in UEFI?<br />
  
