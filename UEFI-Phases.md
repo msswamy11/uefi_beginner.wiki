@@ -14,12 +14,12 @@ It is expected that the SEC infrastructure code and PEI Foundation are not linke
 
 With more analysis.,
 
-As we learned 8086 operates in real mode that is 16 bit.
-  Segments -> 1) code segment, 2) Data segment, 3) stack segment, 4) Extra segment.
-  Physical address = Segment * 16 + Offset
-  Memory protection not available, can be achieved with global descriptor tables(GDT).
+As we learned 8086 operates in real mode that is 16 bit.<br />
+  Segments -> 1) code segment, 2) Data segment, 3) stack segment, 4) Extra segment.<br />
+  Physical address = Segment * 16 + Offset<br />
+  Memory protection not available, can be achieved with global descriptor tables(GDT).<br />
   
-For compatibility, latest processors will start from real mode and switch to protected mode.
+For compatibility, latest processors will start from real mode and switch to protected mode.<br />
 
 # UEFI Security phase(SEC)
 Opens:
