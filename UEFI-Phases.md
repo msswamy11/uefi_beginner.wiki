@@ -42,7 +42,7 @@ Opens:
       * Platform Information PPI: Abstracts platform specific information required for PEI foundation to know where to begin dispatching PEIMs. (It might be first PEIM information to PEI foundation to start dispatching)
       * HOB Data PPI: If this PPI present in list of PPIs from SEC to PEI phase, PEI foundation call gethob() function to get list of all HOBs and to install it. It does this after installing all PPIs passed from SEC into the PPI database and before dispatching any PEIMs..
 
-Execution never comes to SEC, unit next reset.
+Execution never comes to SEC, until next reset.
 
 
 # UEFI Pre-EFI Initialization code(PEI)
