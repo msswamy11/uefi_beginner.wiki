@@ -33,9 +33,7 @@ Opens:
   MTRR's also responsible for BFV write protected.
 * Serving as the root of trust in the system.
   In inductive security design systems, the module which is going to take control subsequently has to be authenticated by SEC firmware(which has root).
-  SO here PEI foundation has to be authenticated by SEC.
-  Understanding: 
-    Piece of firmware which is on ROM, encrypted with OEM signature.
+  SO here PEI foundation has to be authenticated by SEC(Piece of firmware which is on ROM, encrypted with OEM signature).
 * Passing handoff information to the PEI Foundation.
   1. CAR size and location.
   1. Stack size and location.
