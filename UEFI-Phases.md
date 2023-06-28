@@ -30,7 +30,7 @@ Opens:
 * Creating a temporary memory store.
   MTRR's configured to use cache memory as RAM(CAR).
   Here No eviction mode enabled to avoid gradual data export into primary memory that leads SEC phase failure.
-  MTRR's also responsible for Boot Firmware volume write protected(Open: These are on Flash why to make WP??).
+  MTRR's also responsible for BFV write protected.
 * Serving as the root of trust in the system.
   In inductive security design systems, the module which is going to take control subsequently has to be authenticated by SEC firmware(which has root).
   SO here PEI foundation has to be authenticated by SEC.
