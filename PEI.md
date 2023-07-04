@@ -4,7 +4,7 @@ Each PEI Module (PEIM) is stored in a file. It consists of the following: <br />
 * Standard header
 * Execute-in-place code/data section
 * Optional relocation information
-* Authentication information, if present
+* Authentication information, if present <br />
 
 The PEIM binary image can be executed in place from its location in the firmware volume (FV) or
 from a compressed component that will be shadowed after permanent memory has been installed.
