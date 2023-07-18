@@ -53,14 +53,14 @@ Open: What is Boot strap processor.?
     * Discover and maintain boot mode.
     * Invoke DXE Phase.
     
-PEI services list
-    * PPI Service - Facilitate inter module calls between PEIMs.
-    * Boot mode services - S3, S5, Normal boot.
-    * HOB services - Create data structures to transfer data.
-    * Firmware volume services - To locate FV, and PEIMs (Inside Firmware File system - FFS).
-    * Memory services - Memory management services to Create memory, copy, move. Before and after permanent memory discover.
-    * Status code services - Post code(Port 80) and UART for debug test.
-    * Reset services - To initiate warm/cold reset.
+    * PEI services list
+     * PPI Service - Facilitate inter module calls between PEIMs.
+     * Boot mode services - S3, S5, Normal boot.
+     * HOB services - Create data structures to transfer data.
+     * Firmware volume services - To locate FV, and PEIMs (Inside Firmware File system - FFS).
+     * Memory services - Memory management services to Create memory, copy, move. Before and after permanent memory discover.
+     * Status code services - Post code(Port 80) and UART for debug test.
+     * Reset services - To initiate warm/cold reset.
     
 
 1. Pre EFI Initialization Module(PEIM) Dispatcher
