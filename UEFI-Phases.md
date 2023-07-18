@@ -53,8 +53,7 @@ Open: What is Boot strap processor.?
     * Discover and maintain boot mode.
     * Invoke DXE Phase.
     
-**PEI services list**
-
+PEI services list
     * PPI Service - Facilitate inter module calls between PEIMs.
     * Boot mode services - S3, S5, Normal boot.
     * HOB services - Create data structures to transfer data.
