@@ -48,17 +48,17 @@ Execution never comes to SEC, until next reset.
 # UEFI Pre-EFI Initialization code(PEI)
 Open: What is Boot strap processor.?
 1. PEI Foundation
+    * Successfully dispatch Pre-EFI Initialization modules(PEIM).
     * Initialize Permanent memory fully/partially based on implementation. (Where exactly ? end of PEI ? In PEI foundation or PEIMs phase ?)
-    * Pass Primary memory information to DXE via HOB.
-    * Describe Firmware volume locations in HOB.
-    * Discover boot mode.
+    * Discover and maintain boot mode.
+    * Invoke DXE Phase.
     
-1. PEI services list
-    * PPI Service - Facilitate intermodule calls between PEIMs.
+**PEI services list**
+    * PPI Service - Facilitate inter module calls between PEIMs.
     * Boot mode services - S3, S5, Normal boot.
     * HOB services - Create data structures to transfer data.
     * Firmware volume services - To locate FV, and PEIMs (Inside Firmware File system - FFS).
-    * Memory services - Memory management services to Create meomory, copy, move. Before and after permanent memory discover.
+    * Memory services - Memory management services to Create memory, copy, move. Before and after permanent memory discover.
     * Status code services - Post code(Port 80) and UART for debug test.
     * Reset services - To initiate warm/cold reset.
     
@@ -67,6 +67,12 @@ Open: What is Boot strap processor.?
     * State machine, Evaluate dependency expression(DEPEX) of each PEIM which are evaluated. If DEPEX evaluates to TURE, PEIM invoked else Dispatcher move to next PEIM.
     * It will start executing PEIMs based on PPIs installed by foundation code.
     * Last PEIM is to hand over control to DXE phase.
+
+PEIM is responsible for:
+* Initializing some permanent memory complement.
+* Describe the memory in hand-off blocks(HOB).
+* Describe firmware volume locations in HOB.
+* Passing control into DXE phase.
  
 ### PEI --> DXE
 The PEI Foundation uses a special PPI named the DXE Initial Program Load (IPL) PPI to discover and dispatch the DXE Foundation and components that are needed to run the DXE Foundation The final action of the PEI Foundation is to locate and pass control to the DXE IPL PPI. To accomplish this, the PEI Foundation scans all PPIs by GUID for the GUID matching the DXE IPL PPI.
