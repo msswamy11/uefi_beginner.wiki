@@ -8,7 +8,7 @@ Firmware Volumes: Pre-EFI Initialization Modules (PEIMs) reside in firmware volu
 
 The firmware volume (FV) in which the PEI Foundation resides is known as the Boot Firmware Volume (BFV). PEIMs may reside in the BFV or other FVs. A “special” PEIM must be resident in the BFV to provide information about the location of the other FVs.
 
-It is expected that the SEC infrastructure code and PEI Foundation are not linked together as a single ROMable executable image
+Assumption, SEC phase or part of this code might be inside silicon ROM, and remaining UEFI Firmware as single ROMable executable image reside in SPIROM.
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -33,7 +33,7 @@ Opens:
   MTRR's also responsible for BFV write protected.
 * Serving as the root of trust in the system.
   In inductive security design systems, the module which is going to take control subsequently has to be authenticated by SEC firmware(which has root).
-  SO here PEI foundation has to be authenticated by SEC(Piece of firmware which is on ROM, encrypted with OEM signature).
+  So here PEI foundation has to be authenticated by SEC(Piece of firmware which is on ROM, encrypted with OEM signature).
 * Passing handoff information to the PEI Foundation.
   1. CAR size and location.
   1. Stack size and location.
