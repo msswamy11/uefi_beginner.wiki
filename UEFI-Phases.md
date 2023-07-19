@@ -25,15 +25,15 @@ For compatibility, latest processors will start from real mode and switch to pro
 Opens:
   Locates SecCore FFS means ?
 
-* Handling all platform restart events.
-* Locate Boot Firmware volume(BFV) on flash memory by its GUID.
-* Creating a temporary memory store.
+* **Handling all platform restart events**
+* Creating a temporary memory store
   MTRR's configured to use cache memory as RAM(CAR).
   Here No eviction mode enabled to avoid gradual data export into primary memory that leads SEC phase failure.
   MTRR's also responsible for BFV write protected.
 * Serving as the root of trust in the system.
   In inductive security design systems, the module which is going to take control subsequently has to be authenticated by SEC firmware(which has root).
   So here PEI foundation has to be authenticated by SEC(Piece of firmware which is on ROM, encrypted with OEM signature).
+* Locate Boot Firmware volume(BFV) on flash memory by its GUID.
 * Passing handoff information to the PEI Foundation.
   1. CAR size and location.
   1. Stack size and location.
